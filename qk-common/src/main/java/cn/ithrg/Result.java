@@ -1,0 +1,27 @@
+package cn.ithrg;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+/**（qkbz3）
+ * 该类用于统一应用接口的响应结果，包含三部分
+ * code：结果码
+ * msg：错误提示
+ * data：数据
+ */
+/* 知识点：
+你只要分模块开发，每次导包都要考虑一件事情——这个包是给所有模块用的还是单独自己用的
+如果给所有模块用的，大家可以在父工程定义成家产；如果不是所有模块用的，可以声明成家规；
+这里是所有模块要用，所以去：D:\Desktop\Evolution\TTC\qk-parent\qk-common\pom.xml 引入 lombok 依赖
+ */
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class Result {
+    private Integer code;
+    private String msg;
+    private Object data;
+}

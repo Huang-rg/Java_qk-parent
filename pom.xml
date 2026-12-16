@@ -7,13 +7,49 @@
     <groupId>cn.ithrg</groupId>
     <artifactId>qk-parent</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <!--聚合工程的 packaging 是 pom 模式-->
+    <packaging>pom</packaging>
+    <!--聚合了多个子模块-->
+    <modules>
+        <module>qk-common</module>
+        <module>qk-entity</module>
+        <module>qk-management</module>
+    </modules>
 
-    <properties>
+    <!--让我们的父项目继承 springboot 的父工程（qkbz1）--><!--qk-parent 管理 springboot 父工程没有的或者管理不了的-->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.4.8</version>
+    </parent>
+
+    <properties><!--版本管理-->
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <qk-common.version>1.0-SNAPSHOT</qk-common.version>
     </properties>
+    <!--设置家规和家产（qkbz2）-->
+    <!--存放家产-->
+    <dependencies>
+        <!--引入 lombok 的依赖-->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+    </dependencies>
 
-    <!---->
+    <!--存放家规-->
+    <dependencyManagement>
+        <dependencies>
+            <!--引入 qk-common -->
+            <dependency>
+                <groupId>cn.ithrg</groupId>
+                <artifactId>qk-common</artifactId>
+                <version>${qk-common.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
 
 </project>
