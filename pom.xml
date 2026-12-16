@@ -27,7 +27,8 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <qk-common.version>1.0-SNAPSHOT</qk-common.version>
+        <qk.version>1.0-SNAPSHOT</qk.version>
+        <mybatisplus.version>3.5.19</mybatisplus.version>
     </properties>
     <!--设置家规和家产（qkbz2）-->
     <!--存放家产-->
@@ -46,7 +47,25 @@
             <dependency>
                 <groupId>cn.ithrg</groupId>
                 <artifactId>qk-common</artifactId>
-                <version>${qk-common.version}</version>
+                <version>${qk.version}</version>
+            </dependency>
+            <!--导入 mybatic-plus 的起步依赖-->
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-spring-boot3-starter</artifactId>
+                <version>${mybatisplus.version}</version>
+            </dependency>
+            <!--导入 mybatic-plus 的分页插件坐标 mybatis-plus-jsqlparser-->
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-jsqlparser</artifactId>
+                <version>${mybatisplus.version}</version>
+            </dependency>
+            <!--导入 qk-entities 模块-->
+            <dependency>
+                <groupId>cn.ithrg</groupId>
+                <artifactId>qk-entity</artifactId>
+                <version>${qk.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

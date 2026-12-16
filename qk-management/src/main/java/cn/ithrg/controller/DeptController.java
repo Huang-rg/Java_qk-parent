@@ -21,7 +21,7 @@ public class DeptController {
     @GetMapping //
     public Result findByPageAndCondition(
             String name,
-            Integer status,
+            @RequestParam Integer status,
             @RequestParam(defaultValue = "1") Integer page,
             @RequestParam(defaultValue = "10") Integer pageSize
     ) {
