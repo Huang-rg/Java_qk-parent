@@ -43,12 +43,6 @@
     <!--存放家规-->
     <dependencyManagement>
         <dependencies>
-            <!--引入 qk-common -->
-            <dependency>
-                <groupId>cn.ithrg</groupId>
-                <artifactId>qk-common</artifactId>
-                <version>${qk.version}</version>
-            </dependency>
             <!--导入 mybatic-plus 的起步依赖-->
             <dependency>
                 <groupId>com.baomidou</groupId>
@@ -61,10 +55,16 @@
                 <artifactId>mybatis-plus-jsqlparser</artifactId>
                 <version>${mybatisplus.version}</version>
             </dependency>
-            <!--导入 qk-entities 模块-->
+            <!--导入 qk-entity 模块-->
             <dependency>
                 <groupId>cn.ithrg</groupId>
                 <artifactId>qk-entity</artifactId>
+                <version>${qk.version}</version>
+            </dependency>
+            <!--引入 qk-common -->
+            <dependency>
+                <groupId>cn.ithrg</groupId>
+                <artifactId>qk-common</artifactId>
                 <version>${qk.version}</version>
             </dependency>
         </dependencies>

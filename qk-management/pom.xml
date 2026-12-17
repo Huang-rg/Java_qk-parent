@@ -18,17 +18,13 @@
     </properties>
 
     <dependencies>
-        <!--引入 spring-web 的起步依赖--><!--这里是给 controller 使用的（）-->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
-        </dependency>
+
         <!--引入 qk-common -->
         <dependency>
             <groupId>cn.ithrg</groupId>
             <artifactId>qk-common</artifactId>
         </dependency>
-        <!--导入 mysql 的驱动 jar 包-->
+        <!--导入 mysql 的驱动 jar 包   extends BaseMapper<Dept> 的时候用的-->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
@@ -53,6 +49,11 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
+        </dependency>
+        <!--导入 qk-entity 模块-->
+        <dependency>
+            <groupId>cn.ithrg</groupId>
+            <artifactId>qk-entity</artifactId>
         </dependency>
     </dependencies>
 

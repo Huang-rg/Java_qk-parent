@@ -17,4 +17,15 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <dependencies>
+        <!--
+            引入 spring-web 的起步依赖（这里是给 controller 使用的）
+            解决和前端请求对接的问题，内置 tomcat 服务器，帮我们做了 ioc 容器 ，以及让我们可以 di 注入 bean 去使用
+        -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+    </dependencies>
+
 </project>

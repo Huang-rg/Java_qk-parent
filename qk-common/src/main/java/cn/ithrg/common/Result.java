@@ -26,6 +26,7 @@ public class Result {
     private String msg;
     private Object data;
 
+    // 内置一些创建本类对象的方式，让使用者统一格式。疑惑答疑：为什么是 data 不是 PageBean ？两不是一个东西吗？我懂了，是不是 data 能装所有。
     public static Result ok(Object data) {
         return new Result(1, "操作成功", data);
     }
